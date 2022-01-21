@@ -1,4 +1,4 @@
-# Batch Commands Functions
+# Run Batch Commands Functions
 
 The batch commands functions will allow you to simply create a batch of commands to execute and the results
 are stored in a list that can be passed to the Generateresults function to return a string report 
